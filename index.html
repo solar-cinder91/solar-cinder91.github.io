@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51空丶梦幻丶果冻mv | 轻影像工作室 · 梦幻果冻质感短片</title>
+<meta name="description" content="51空丶梦幻丶果冻mv 是一家专注梦幻果冻质感影像创作的轻影像工作室，提供品牌短片、音乐视觉、旅拍记录与原创MV策划，用通透光影与果冻质感讲述真实故事。">
+<meta name="keywords" content="51空丶梦幻丶果冻mv,梦幻MV,果冻质感影像,轻影像工作室,原创MV,品牌短片">
+<meta name="theme-color" content="#3b3f8f">
+<link rel="canonical" href="https://www.51kong-jellymv.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="51空丶梦幻丶果冻mv | 轻影像工作室">
+<meta property="og:description" content="用通透光影与果冻质感，创作属于你的梦幻短片。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51空丶梦幻丶果冻mv",
+  "alternateName": "51空梦幻果冻MV工作室",
+  "url": "https://www.51kong-jellymv.com/",
+  "description": "专注梦幻果冻质感影像创作的轻影像工作室，业务涵盖品牌短片、音乐视觉、旅拍记录与原创MV策划。",
+  "foundingDate": "2019-05-01",
+  "email": "hello@51kong-jellymv.com",
+  "areaServed": "全国",
+  "sameAs": [
+    "https://www.51kong-jellymv.com/works",
+    "https://www.51kong-jellymv.com/about"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#3b3f8f;
+    --brand-2:#7a5cff;
+    --accent:#ff8fb1;
+    --accent-2:#5ee0d6;
+    --ink:#22243a;
+    --ink-soft:#4b4f6b;
+    --line:#e3e5f0;
+    --bg:#f6f7fc;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(59,63,143,.10);
+    --radius:18px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+  .section{padding:clamp(48px,7vw,88px) 0;}
+  .section-head{max-width:720px;margin-bottom:clamp(24px,4vw,40px);}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.22em;
+    color:var(--brand-2);font-weight:700;text-transform:uppercase;
+    background:rgba(122,92,255,.10);padding:4px 12px;border-radius:999px;
+  }
+  h2{font-size:clamp(1.5rem,3.2vw,2.15rem);line-height:1.3;margin:.5em 0 .4em;}
+  h3{font-size:1.12rem;margin:0 0 .4em;}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .lead{font-size:1.05rem;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,247,252,.86);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:18px;height:66px;}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);font-size:1rem;letter-spacing:.02em;}
+  .logo .dot{
+    width:26px;height:26px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand-2),var(--accent-2));
+    box-shadow:inset 0 0 0 3px rgba(255,255,255,.55);
+  }
+  .logo:hover{text-decoration:none;color:var(--brand);}
+  .nav-links{display:flex;gap:4px;margin-left:auto;align-items:center;}
+  .nav-links a{
+    padding:8px 12px;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover{background:rgba(122,92,255,.10);color:var(--brand);text-decoration:none;}
+  .nav-cta{
+    background:var(--brand);color:#fff !important;border-radius:999px !important;
+    padding:9px 18px !important;font-weight:700;
+  }
+  .nav-cta:hover{background:var(--brand-2) !important;}
+  .burger{
+    display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+    border:1px solid var(--line);background:var(--card);cursor:pointer;
+    align-items:center;justify-content:center;font-size:1.25rem;color:var(--brand);
+  }
+  @media (max-width:860px){
+    .burger{display:flex;}
+    .nav-links{
+      position:absolute;top:66px;left:0;right:0;
+      flex-direction:column;align-items:stretch;gap:2px;
+      background:var(--card);border-bottom:1px solid var(--line);
+      padding:10px 16px 18px;display:none;box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:12px 14px;}
+    .nav-cta{text-align:center;margin-top:6px;}
+  }
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 12% -10%,rgba(122,92,255,.18),transparent 60%),
+      radial-gradient(700px 380px at 92% 8%,rgba(94,224,214,.18),transparent 62%),
+      linear-gradient(180deg,#f6f7fc 0%,#eef0fb 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,56px);
+    align-items:center;padding:clamp(40px,7vw,80px) 0;
+  }
+  @media (max-width:860px){ .hero-grid{grid-template-columns:1fr;} }
+  h1{
+    font-size:clamp(1.9rem,5vw,3.2rem);
+    line-height:1.18;margin:0 0 .45em;letter-spacing:-.01em;
+    background:linear-gradient(120deg,var(--brand),var(--brand-2) 55%,var(--accent));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p{font-size:clamp(1rem,1.6vw,1.12rem);max-width:36em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border-radius:999px;
+    padding:12px 24px;font-weight:700;font-size:.96rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;}
+  .btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:0 12px 24px rgba(122,92,255,.28);text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.7);color:var(--brand);border-color:var(--line);}
+  .btn-ghost:hover{background:#fff;transform:translateY(-2px);text-decoration:none;box-shadow:var(--shadow);}
+  .hero-media{position:relative;}
+  .hero-media img{
+    border-radius:26px;box-shadow:0 26px 60px rgba(59,63,143,.22);
+    aspect-ratio:4/3;object-fit:cover;
+  }
+  .hero-badge{
+    position:absolute;left:-10px;bottom:-16px;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:12px 18px;box-shadow:var(--shadow);font-size:.86rem;color:var(--ink-soft);
+  }
+  .hero-badge strong{color:var(--brand);font-size:1.15rem;display:block;}
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8px;
+    border-top:1px dashed var(--line);padding-top:22px;
+  }
+  @media (max-width:600px){ .stats{grid-template-columns:repeat(2,1fr);} }
+  .stat b{display:block;font-size:1.35rem;color:var(--brand);}
+  .stat span{font-size:.84rem;color:var(--ink-soft);}
+
+  /* services */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+  @media (max-width:900px){ .grid-3{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:600px){ .grid-3{grid-template-columns:1fr;} }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,2.6vw,26px);box-shadow:0 2px 10px rgba(59,63,143,.04);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(122,92,255,.4);}
+  .icon{
+    width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+    font-size:1.3rem;margin-bottom:14px;
+    background:linear-gradient(135deg,rgba(122,92,255,.16),rgba(94,224,214,.2));
+  }
+  .tagline{font-size:.85rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em;}
+
+  /* works */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    border-radius:999px;padding:8px 18px;font-size:.9rem;cursor:pointer;
+    transition:all .18s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+  .works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+  @media (max-width:900px){ .works-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:600px){ .works-grid{grid-template-columns:1fr;} }
+  .work{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .22s,box-shadow .22s;
+  }
+  .work:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .work img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s;}
+  .work:hover img{transform:scale(1.04);}
+  .work-body{padding:16px 18px 18px;}
+  .work-body h3{font-size:1.02rem;}
+  .work-body p{font-size:.9rem;margin-bottom:10px;}
+  .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.8rem;color:var(--ink-soft);}
+  .like{
+    display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+    background:transparent;border-radius:999px;padding:5px 12px;cursor:pointer;
+    font-size:.82rem;color:var(--ink-soft);font-family:inherit;transition:all .18s;
+  }
+  .like:hover{border-color:var(--accent);color:#d94f7d;}
+  .like.on{background:rgba(255,143,177,.16);border-color:var(--accent);color:#d94f7d;font-weight:700;}
+  .empty{padding:28px;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);grid-column:1/-1;}
+
+  /* story / about */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);align-items:center;}
+  @media (max-width:860px){ .split{grid-template-columns:1fr;} }
+  .split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+  .checklist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;}
+  .checklist li{
+    display:flex;gap:12px;align-items:flex-start;background:var(--card);
+    border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:.94rem;
+    color:var(--ink-soft);
+  }
+  .checklist li::before{
+    content:"◆";color:var(--brand-2);font-size:.8rem;line-height:1.9;
+  }
+
+  /* process */
+  .process{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px);}
+  @media (max-width:900px){ .process{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:520px){ .process{grid-template-columns:1fr;} }
+  .step{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;position:relative;transition:box-shadow .2s,transform .2s;
+  }
+  .step:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+  .step b{
+    display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;
+    background:var(--brand);color:#fff;font-size:.9rem;margin-bottom:12px;
+  }
+  .step p{font-size:.9rem;margin:0;}
+
+  /* notes */
+  .notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+  @media (max-width:900px){ .notes-grid{grid-template-columns:1fr;} }
+  .note{
+    background:linear-gradient(170deg,#fff,#f3f4fd);
+    border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+    display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s;
+  }
+  .note:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .note .date{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.05em;}
+  .note h3{font-size:1.05rem;margin:0;}
+  .note p{font-size:.92rem;margin:0;}
+  .note .more{
+    margin-top:auto;font-size:.86rem;font-weight:700;color:var(--brand);
+    background:none;border:none;padding:0;cursor:pointer;text-align:left;font-family:inherit;
+  }
+  .note .more:hover{text-decoration:underline;}
+  .note .extra{display:none;font-size:.9rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:10px;}
+  .note.open .extra{display:block;}
+
+  /* faq */
+  .faq{max-width:860px;margin:0 auto;}
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;
+    background:none;border:none;padding:16px 20px;font-size:1rem;font-weight:700;
+    color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .sign{color:var(--brand-2);transition:transform .25s;font-size:1.1rem;}
+  .faq-item.open .faq-q .sign{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+  .faq-a p{font-size:.94rem;padding-bottom:16px;margin:0;}
+  .faq-item.open .faq-a{max-height:340px;}
+
+  /* contact */
+  .contact{
+    background:linear-gradient(135deg,var(--brand) 0%,#4d3fae 55%,#6a4fe0 100%);
+    color:#fff;border-radius:26px;padding:clamp(28px,5vw,56px);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,44px);
+    box-shadow:0 24px 60px rgba(59,63,143,.28);
+  }
+  @media (max-width:860px){ .contact{grid-template-columns:1fr;} }
+  .contact h2{color:#fff;margin-top:0;}
+  .contact p{color:rgba(255,255,255,.86);}
+  .contact .tagline{color:var(--accent-2);}
+  .form-row{display:grid;gap:12px;}
+  .form-row input,.form-row select,.form-row textarea{
+    width:100%;padding:13px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.3);
+    background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.94rem;
+  }
+  .form-row input::placeholder,.form-row textarea::placeholder{color:rgba(255,255,255,.65);}
+  .form-row input:focus,.form-row select:focus,.form-row textarea:focus{
+    outline:none;border-color:var(--accent-2);background:rgba(255,255,255,.2);
+  }
+  .form-row select option{color:var(--ink);}
+  .btn-light{background:#fff;color:var(--brand);border:none;}
+  .btn-light:hover{background:var(--accent-2);color:#123;text-decoration:none;transform:translateY(-2px);}
+  .form-msg{font-size:.88rem;color:var(--accent-2);min-height:1.4em;margin:0;}
+
+  /* footer */
+  footer.site{
+    background:#1c1e34;color:#c9cce3;margin-top:clamp(40px,6vw,70px);
+    padding:clamp(34px,5vw,56px) 0 26px;font-size:.92rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px);}
+  @media (max-width:860px){ .foot-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:520px){ .foot-grid{grid-template-columns:1fr;} }
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 12px;}
+  footer.site a{color:#c9cce3;}
+  footer.site a:hover{color:var(--accent-2);}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#9ea2c0;
+  }
+  .brand-mark{font-weight:800;color:#fff;font-size:1.02rem;display:flex;align-items:center;gap:9px;margin-bottom:10px;}
+  .brand-mark .dot{width:22px;height:22px;border-radius:8px;background:linear-gradient(135deg,var(--brand-2),var(--accent-2));}
+
+  /* toast & back to top */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:#1c1e34;color:#fff;padding:11px 22px;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+    box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:18px;bottom:22px;width:48px;height:48px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(59,63,143,.35);opacity:0;pointer-events:none;
+    transition:all .28s;z-index:150;display:grid;place-items:center;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-2);transform:translateY(-3px);}
+  .search{
+    display:flex;gap:8px;margin-bottom:22px;max-width:520px;
+  }
+  .search input{
+    flex:1;padding:12px 16px;border-radius:12px;border:1px solid var(--line);
+    background:var(--card);font-family:inherit;font-size:.94rem;color:var(--ink);
+  }
+  .search input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(122,92,255,.15);}
+  .search button{
+    border:none;border-radius:12px;padding:0 20px;background:var(--brand);color:#fff;
+    font-weight:700;cursor:pointer;font-family:inherit;transition:background .2s;
+  }
+  .search button:hover{background:var(--brand-2);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>51空丶梦幻丶果冻mv</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#services">服务方向</a>
+      <a href="#works">精选作品</a>
+      <a href="#story">创作理念</a>
+      <a href="#process">合作流程</a>
+      <a href="#notes">影像手记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">预约沟通</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻影像工作室 · 梦幻果冻质感</span>
+        <h1 id="hero-title">51空丶梦幻丶果冻mv</h1>
+        <p class="lead">我们用通透的光影、半透明的层次和柔润的果冻质感，把一段旋律、一个品牌或一次旅行，拍成可以被反复回看的短片。51空丶梦幻丶果冻mv 相信：好的 MV 不只是画面堆叠，而是让情绪落在正确的光里。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">查看精选作品</a>
+          <a href="#contact" class="btn btn-ghost">聊聊你的拍摄计划</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>180+</b><span>原创短片交付</span></div>
+          <div class="stat"><b>36</b><span>合作音乐人</span></div>
+          <div class="stat"><b>9城</b><span>实地取景经验</span></div>
+          <div class="stat"><b>4.9</b><span>客户平均评分</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=80" alt="梦幻色调的逆光人像，呈现51空丶梦幻丶果冻mv的果冻质感影像风格" loading="eager" width="1200" height="900">
+        <div class="hero-badge"><strong>果冻质感</strong>通透 · 柔润 · 有呼吸感</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务方向</span>
+        <h2 id="services-title">四种影像路径，回应不同的表达需求</h2>
+        <p>51空丶梦幻丶果冻mv 把创作拆成四条清晰的路径：音乐视觉、品牌短片、旅拍记录与原创策划。每条路径都从故事出发，再用果冻质感的调色与布光收束，让画面既有辨识度，也经得起反复观看。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">♪</div>
+          <span class="tagline">MUSIC VISUAL</span>
+          <h3>音乐视觉 MV</h3>
+          <p>为独立音乐人、乐队与国风唱作人定制完整 MV。我们从歌词的呼吸节奏出发设计分镜，用半透明纱布、水纹投影和柔光灯罩出果冻般的层次，让副歌的情绪在画面里自然涨落。前期包含概念提案、场景勘景与试拍，交付 4K 成片与竖版切片。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◇</div>
+          <span class="tagline">BRAND FILM</span>
+          <h3>品牌情绪短片</h3>
+          <p>面向香氛、饮品、美妆与生活方式品牌的形象短片。我们把产品放进真实的使用场景，用通透的材质表现和克制的运镜，让产品自己说话。提供 30 秒主片、15 秒投放版与九宫格静帧，适配从大屏到信息流的不同画幅。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⛰</div>
+          <span class="tagline">TRAVEL LOG</span>
+          <h3>旅拍与纪录</h3>
+          <p>海岛、古镇、雪山与城市夜景，都是我们擅长取景的地方。旅拍团队随行跟拍，捕捉自然光下的真实反应，再以梦幻果冻 mv 的调性统一全片色彩，让一次出行变成一支完整的情绪记录。可选 1 分钟精华版与 3 分钟完整版。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <span class="tagline">ORIGINAL</span>
+          <h3>原创 MV 策划</h3>
+          <p>没有现成歌曲也能开始。我们与词曲作者、编曲人协作，从主题、旋律到画面同步推进，完成一支真正意义上的原创 MV。适合个人纪念、毕业作品、求婚与周年影像，交付含歌词字幕的成片与封面海报。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◐</div>
+          <span class="tagline">COLOR GRADE</span>
+          <h3>调色与质感定制</h3>
+          <p>已拍摄完成的素材也能焕新。我们提供单独的调色与质感服务，围绕果冻质感的通透、柔润与微光溢出做逐镜处理，输出风格测试片供确认后再全片铺开。适合希望统一多支素材风格的品牌内容团队。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">▣</div>
+          <span class="tagline">LIVE CUT</span>
+          <h3>演出现场快剪</h3>
+          <p>音乐节、Livehouse 与小剧场演出，我们提供现场多机位跟拍与当日快剪。梦幻果冻 mv 的视觉语言同样适用于舞台：追光、烟机与观众表情，在果冻质感调色后呈现出更柔软的现场氛围。支持演出当晚交付 45 秒预告。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works" aria-labelledby="works-title" style="background:linear-gradient(180deg,#eef0fb,#f6f7fc);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选作品</span>
+        <h2 id="works-title">近期完成的梦幻果冻质感短片</h2>
+        <p>下面这些作品来自不同城市、不同客户，但共享同一套视觉语言：通透的材质、柔润的高光、以及被光包裹的情绪。你可以按类型筛选，也可以直接搜索片名或关键词。</p>
+      </div>
+
+      <div class="search" role="search">
+        <label for="workSearch" style="position:absolute;left:-9999px;">搜索作品</label>
+        <input id="workSearch" type="search" placeholder="搜索片名、城市或关键词，如「海岛」「香氛」" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="作品类型筛选">
+        <button class="chip active" data-type="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-type="music" role="tab" aria-selected="false">音乐 MV</button>
+        <button class="chip" data-type="brand" role="tab" aria-selected="false">品牌短片</button>
+        <button class="chip" data-type="travel" role="tab" aria-selected="false">旅拍纪录</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-type="music" data-keys="潮汐 海岛 乐队 音乐">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80" alt="海边逆光下的乐队主唱侧影，51空丶梦幻丶果冻mv音乐MV《潮汐来信》拍摄现场" loading="lazy" width="900" height="620">
+          <div class="work-body">
+            <h3>《潮汐来信》乐队 MV</h3>
+            <p>在东海边的礁石滩连续拍摄两天，等待日出前的蓝调时刻，用慢门水纹与柔光纱幕拍出潮汐一般的呼吸感。</p>
+            <div class="meta">
+              <span>音乐 MV · 4K</span>
+              <button class="like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="brand" data-keys="香氛 玻璃 品牌 光影">
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80" alt="通透玻璃香水瓶在柔光中呈现果冻质感，51空丶梦幻丶果冻mv香氛品牌短片画面" loading="lazy" width="900" height="620">
+          <div class="work-body">
+            <h3>「白柚晨光」香氛短片</h3>
+            <p>为香氛品牌拍摄的 30 秒形象片，用亚克力棱镜与雾面玻璃制造折射，让气味仿佛有了可见的形状。</p>
+            <div class="meta">
+              <span>品牌短片 · 30s</span>
+              <button class="like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">412</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="travel" data-keys="古镇 雨 旅拍 江南">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80" alt="江南古镇雨后石板路与灯笼倒影，51空丶梦幻丶果冻mv旅拍纪录取景画面" loading="lazy" width="900" height="620">
+          <div class="work-body">
+            <h3>《雨后十二时》江南旅拍</h3>
+            <p>跟着一场梅雨走完三座古镇，记录湿润瓦檐、摇晃灯笼与巷口热气，全片使用低饱和果冻调色。</p>
+            <div class="meta">
+              <span>旅拍纪录 · 3min</span>
+              <button class="like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">198</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="music" data-keys="国风 庭院 独唱 音乐">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="国风庭院中独唱者的柔光剪影，51空丶梦幻丶果冻mv国风音乐MV画面" loading="lazy" width="900" height="620">
+          <div class="work-body">
+            <h3>《风起檐下》国风 MV</h3>
+            <p>以老宅回廊为主场景，用纱幔与水面反光做天然柔光箱，副歌部分以升格捕捉衣袂翻飞的半透明瞬间。</p>
+            <div class="meta">
+              <span>音乐 MV · 4K</span>
+              <button class="like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">355</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="brand" data-keys="饮品 气泡 夏日 品牌">
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80" alt="夏日气泡饮品内气泡上升特写，51空丶梦幻丶果冻mv饮品品牌短片素材" loading="lazy" width="900" height="620">
+          <div class="work-body">
+            <h3>「气泡日记」饮品短片</h3>
+            <p>微距镜头下的气泡上升与冰块融化，是果冻质感最直接的表达。成片同时输出 9:16 竖版用于社交投放。</p>
+            <div class="meta">
+              <span>品牌短片 · 15s</span>
+              <button class="like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">520</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="travel" data-keys="雪山 公路 自驾 旅拍">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80" alt="雪山公路清晨薄雾，51空丶梦幻丶果冻mv自驾旅拍纪录画面" loading="lazy" width="900" height="620">
+          <div class="work-body">
+            <h3>《向雪山借光》自驾纪录</h3>
+            <p>七天两千公里的自驾行程，用航拍与车内侧拍交替剪辑，在高原强光下依然保持柔润的果冻质感层次。</p>
+            <div class="meta">
+              <span>旅拍纪录 · 3min</span>
+              <button class="like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">241</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有匹配的作品，试试其他关键词或切换类型。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">创作理念</span>
+        <h2 id="story-title">为什么我们坚持「果冻质感」</h2>
+        <p>果冻质感是一种视觉描述，也是一种工作方法。它意味着画面里的光要能透过去，皮肤要有真实的湿润感，材质之间要有柔和的过渡，而不是生硬的边界。51空丶梦幻丶果冻mv 在每一次拍摄前都会做质感测试：同一盏灯，换三种柔光布，看它在皮肤和玻璃上的差异。</p>
+        <p>我们相信，梦幻不等于失真。恰恰相反，只有对光线、材质和情绪都足够诚实，那些柔润的高光才会显得可信。所以我们会花很多时间在勘景、试光和与客户的对话上，直到画面对得起故事本身。</p>
+        <ul class="checklist">
+          <li>每支片子先写 200 字情绪纲要，再谈镜头与器材。</li>
+          <li>调色坚持逐镜处理，拒绝一套 LUT 套全片。</li>
+          <li>尊重自然光，人工布光只做情绪上的加法。</li>
+          <li>交付包含成片、竖版切片与静帧素材包。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=80" alt="摄影棚内柔光布与灯架布置，51空丶梦幻丶果冻mv的果冻质感灯光测试现场" loading="lazy" width="1000" height="800">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process" aria-labelledby="process-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">合作流程</span>
+        <h2 id="process-title">从一次对话，到一支可以反复回看的短片</h2>
+        <p>流程透明，节点清晰。每个阶段都会与你确认，避免到最后才发现方向偏差。</p>
+      </div>
+      <div class="process">
+        <div class="step"><b>01</b><h3>需求对话</h3><p>30 分钟线上沟通，了解歌曲、品牌或行程，确认预算区间与交付时间。</p></div>
+        <div class="step"><b>02</b><h3>概念与分镜</h3><p>输出情绪板与分镜脚本，确定视觉基调、场景清单与服化道方向。</p></div>
+        <div class="step"><b>03</b><h3>拍摄执行</h3><p>勘景试光后正式拍摄，现场提供监视回放，重要镜头当天即确认。</p></div>
+        <div class="step"><b>04</b><h3>调色交付</h3><p>剪辑、调色、混音完成后提供两轮修改，最终交付多画幅成片。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="section" id="notes" aria-labelledby="notes-title" style="background:linear-gradient(180deg,#f6f7fc,#eef0fb);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影像手记</span>
+        <h2 id="notes-title">拍摄之外，我们还在想什么</h2>
+        <p>一些关于布光、调色与创作习惯的随笔，来自 51空丶梦幻丶果冻mv 的日常工作现场。</p>
+      </div>
+      <div class="notes-grid">
+        <article class="note">
+          <span class="date">2026 · 11 · 18</span>
+          <h3>柔光布的三种叠法，决定果冻质感的成败</h3>
+          <p>同一盏 300W 的灯，叠一层、两层、三层柔光布，落在皮肤上的过渡完全不同。我们更偏爱两层叠加再补一块反光板的方式。</p>
+          <div class="extra"><p>实测下来，两层柔光加侧后方的白反光，能保留鼻梁高光的同时让阴影边缘变得柔软，这正是果冻质感的关键。三层全柔会损失立体感，画面容易发灰。</p></div>
+          <button class="more" type="button">展开阅读</button>
+        </article>
+        <article class="note">
+          <span class="date">2026 · 10 · 30</span>
+          <h3>为什么旅拍要预留一个「什么都不拍」的下午</h3>
+          <p>行程排得太满，画面就会变成景点打卡。我们习惯在旅拍中留出半天，只为等一场光，或者让被摄者自然地走走停停。</p>
+          <div class="extra"><p>很多客户后来最喜欢的镜头，都来自那段没有明确任务的下午。人在放松时的神态，比任何摆拍都更接近梦幻果冻 mv 想要的可信情绪。</p></div>
+          <button class="more" type="button">展开阅读</button>
+        </article>
+        <article class="note">
+          <span class="date">2026 · 10 · 09</span>
+          <h3>竖版切片不是简单裁切</h3>
+          <p>同一支片子，横版与竖版的构图逻辑完全不同。我们在拍摄时就会预留安全区，并在剪辑时重新组织镜头顺序，而不是机械裁切。</p>
+          <div class="extra"><p>竖版更依赖人物距离与背景留白，所以拍摄现场会同时记录两套机位。这也让最终的投放素材保持同一套果冻质感表达，不因画幅变化而割裂。</p></div>
+          <button class="more" type="button">展开阅读</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">合作前，你可能想知道</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一支梦幻果冻质感的 MV 通常需要多久？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从确认需求到最终交付，音乐 MV 一般需要 4 到 6 周，其中拍摄 1 至 2 天，前期提案与后期各占约两周。若涉及多地取景或原创歌曲制作，周期会相应延长，我们会在报价阶段给出明确的时间表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预算有限时，应该如何取舍？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议优先保证光线与调色，这两部分直接决定果冻质感的成败；场景数量可以压缩，集中在一个或两个场地把画面做透。我们也提供轻量版方案，用单机位与自然光完成 60 秒短片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以只在后期做果冻质感调色吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但效果取决于原始素材的光线条件。如果拍摄时高光已经有过度溢出，后期很难还原层次。我们会先看素材片段，再判断是否需要补拍或只做局部质感强化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">外地拍摄如何安排差旅？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>团队可按项目前往不同城市，差旅费用按实际发生单独列明。我们会在前期勘景阶段提供两到三个替代场地，方便你在预算与画面之间做平衡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片版权归谁？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>成片的使用权归委托方所有，可用于品牌宣传与公开发布；51空丶梦幻丶果冻mv 保留在作品集与案例展示中使用的权利。如需买断或独家授权，可在合同中单独约定。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" aria-labelledby="contact-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <span class="eyebrow">预约沟通</span>
+          <h2 id="contact-title">把你的故事，交给一束会呼吸的光</h2>
+          <p>告诉我们你想拍什么：一首歌、一个产品，或一次难得的出行。我们会在两个工作日内回复，附上初步的创意方向与预算区间。</p>
+          <p style="font-size:.9rem;">合作邮箱：hello@51kong-jellymv.com<br>工作时间：周一至周六 10:00 – 19:00</p>
+        </div>
+        <form class="form-row" id="contactForm" novalidate>
+          <label for="cName" style="position:absolute;left:-9999px;">您的称呼</label>
+          <input id="cName" type="text" placeholder="您的称呼" required>
+          <label for="cType" style="position:absolute;left:-9999px;">合作类型</label>
+          <select id="cType">
+            <option value="">请选择合作类型</option>
+            <option>音乐 MV</option>
+            <option>品牌短片</option>
+            <option>旅拍纪录</option>
+            <option>原创策划</option>
+          </select>
+          <label for="cMsg" style="position:absolute;left:-9999px;">项目简述</label>
+          <textarea id="cMsg" rows="3" placeholder="简单描述你的项目、期望时间与参考风格"></textarea>
+          <button class="btn btn-light" type="submit">提交沟通意向</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand-mark"><span class="dot" aria-hidden="true"></span>51空丶梦幻丶果冻mv</div>
+        <p style="color:#c9cce3;">专注梦幻果冻质感影像的轻影像工作室，业务涵盖音乐 MV、品牌短片、旅拍纪录与原创策划，用通透光影讲述真实故事。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#services">服务方向</a></li>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#story">创作理念</a></li>
+          <li><a href="#process">合作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#notes">影像手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约沟通</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>hello@51kong-jellymv.com</li>
+          <li>周一至周六 10:00–19:00</li>
+          <li>支持全国范围项目拍摄</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51空丶梦幻丶果冻mv · 保留所有权利</span>
+      <span>梦幻果冻质感影像 · 用光记录情绪</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(navLinks.classList.contains('open')){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- like buttons ---------- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已标记喜欢，感谢你的支持' : '已取消喜欢');
+    });
+  });
+
+  /* ---------- works filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var input = document.getElementById('workSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var typeOk = currentType === 'all' || w.dataset.type === currentType;
+      var text = (w.textContent + ' ' + (w.dataset.keys || '')).toLowerCase();
+      var keyOk = !kw || text.indexOf(kw) !== -1;
+      var visible = typeOk && keyOk;
+      w.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    return shown;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentType = chip.dataset.type;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    var n = applyFilter();
+    showToast(n ? '找到 ' + n + ' 支相关作品' : '没有匹配的作品');
+  });
+  input.addEventListener('input', function(){
+    if(input.value.trim() === ''){ applyFilter(); }
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* ---------- notes expand ---------- */
+  document.querySelectorAll('.note').forEach(function(note){
+    var btn = note.querySelector('.more');
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      var open = note.classList.toggle('open');
+      btn.textContent = open ? '收起内容' : '展开阅读';
+      if(open){ btn.setAttribute('aria-expanded','true'); }
+      else { btn.setAttribute('aria-expanded','false'); }
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- contact form ---------- */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var type = document.getElementById('cType').value;
+    if(!name){
+      formMsg.textContent = '请先填写您的称呼。';
+      document.getElementById('cName').focus();
+      return;
+    }
+    if(!type){
+      formMsg.textContent = '请选择一种合作类型。';
+      document.getElementById('cType').focus();
+      return;
+    }
+    formMsg.textContent = '已收到，' + name + '，我们会在两个工作日内通过邮件与你联系。';
+    showToast('沟通意向已提交');
+    form.reset();
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
